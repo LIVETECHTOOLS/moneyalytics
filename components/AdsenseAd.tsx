@@ -1,0 +1,4 @@
+"use client";
+import { useEffect } from 'react';
+import { ADS_CONFIG } from '@/config/ads';
+export default function AdsenseAd({ slot }: any){ useEffect(()=>{ if(!ADS_CONFIG.enableAds) return; if(!document.querySelector(`script[data-ads-client="${ADS_CONFIG.client}"]`)){ const s=document.createElement('script'); s.setAttribute('async','true'); s.setAttribute('data-ads-client',ADS_CONFIG.client); s.src=`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADS_CONFIG.client}`; s.crossOrigin='anonymous'; document.head.appendChild(s);} try{(window.adsbygoogle=window.adsbygoogle||[]).push({});}catch{} },[]); return <div className='w-full flex justify-center my-6'><ins className='adsbygoogle' style={{display:'block'}} data-ad-client={ADS_CONFIG.client} data-ad-slot={slot}></ins></div>; }

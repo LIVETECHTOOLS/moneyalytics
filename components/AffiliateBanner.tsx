@@ -1,0 +1,1 @@
+import Image from 'next/image'; import Link from 'next/link'; export default function AffiliateBanner({ image='/images/ads/banner1.jpg', alt='Offer', href='#' }: any){ return (<div className='mx-auto my-6 max-w-md'><Link href={href}><Image src={image} alt={alt} width={1200} height={300} className='rounded-xl object-cover' /></Link></div>);}

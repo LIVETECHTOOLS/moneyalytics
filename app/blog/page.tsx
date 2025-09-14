@@ -1,0 +1,1 @@
+import posts from '@/data/posts'; import BlogCard from '@/components/BlogCard'; export default function BlogIndex(){ return (<main className='max-w-7xl mx-auto px-4 py-12'><h1 className='text-3xl font-bold mb-6'>Blog</h1><div className='grid gap-8 sm:grid-cols-2 lg:grid-cols-3'>{posts.map((p:any)=>(<BlogCard key={p.slug} post={p}/>))}</div></main>);}

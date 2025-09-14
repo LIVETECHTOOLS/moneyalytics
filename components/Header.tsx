@@ -1,0 +1,3 @@
+"use client";
+import Link from 'next/link';
+export default function Header(){return (<header className='bg-white shadow'><div className='max-w-7xl mx-auto px-4 py-4 flex justify-between items-center'><Link href='/' className='text-2xl font-bold'>Moneyalytics</Link><nav className='hidden md:flex space-x-6'><Link href='/blog'>Blog</Link><Link href='/about'>About</Link><Link href='/contact'>Contact</Link></nav></div></header>);}
